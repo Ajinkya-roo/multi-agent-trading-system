@@ -1,0 +1,37 @@
+# Async + infrastructure
+asyncio-mqtt==0.16.2
+redis[asyncio]==5.0.1
+aioredis==2.0.1
+asyncpg==0.29.0
+sqlalchemy[asyncio]==2.0.25
+
+# Data + analysis
+pandas==2.2.0
+numpy==1.26.3
+ta==0.11.0
+pandas-ta==0.3.14b0
+
+# AI
+anthropic>=0.40.0
+
+# Brokers
+kiteconnect==4.1.0
+
+# Database
+alembic==1.13.1
+
+# Notifications
+python-telegram-bot==20.7
+
+# Backtesting
+vectorbt==0.26.2
+
+# Web scraping (Insights Aggregator)
+httpx==0.26.0
+beautifulsoup4==4.12.3
+
+# Utilities
+python-dotenv==1.0.0
+structlog==24.1.0
+pyotp==2.9.0                  # Zerodha 2FA TOTP
+pydantic==2.6.0
